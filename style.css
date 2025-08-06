@@ -1,0 +1,27 @@
+#t1{
+    border: 1px solid black;
+    border-width: medium;
+    display: block;
+    border-radius: 5px;
+    font-size: large;
+    color:brown;
+    padding: 5px;
+    
+
+}
+body{
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 50px;
+    width: 85%;
+    font-size: large;
+}
+h1{
+    color: rgb(66, 77, 77);
+}
+hr{
+    border: 2px solid brown;
+}
+tbody{
+    color: black;
+}
